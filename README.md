@@ -146,7 +146,7 @@ Los KPI del Data Mart alimentan el **Balanced Scorecard 2027**; por ejemplo, la 
 ## Estructura del repositorio
 
 ```text
-sanfernando-datamart-bi/
+DATA_MART_SAN_FERNANDO/
 ├── datos_origen/
 │   └── OrigenDatamart_SanFernando_20261113.xlsx   # Excel origen cargado a la capa cruda
 ├── sql/
