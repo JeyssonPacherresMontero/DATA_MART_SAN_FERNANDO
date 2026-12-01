@@ -1,0 +1,9 @@
+# Artefactos de compilación de SSIS / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+# Archivos temporales de Office y Power BI
+~$*
+*.tmp

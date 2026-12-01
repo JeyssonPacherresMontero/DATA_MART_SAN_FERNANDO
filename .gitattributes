@@ -1,0 +1,10 @@
+*.sql   -text
+*.dtsx  -text
+*.dtproj -text
+*.conmgr -text
+*.params -text
+*.database -text
+*.pbix  binary
+*.xlsx  binary
+*.docx  binary
+*.png   binary
