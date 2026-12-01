@@ -197,4 +197,4 @@ DATA_MART_SAN_FERNANDO/
 
 ## Nota sobre los datos
 
-Los datos personales se trataron con criterios de minimización y confidencialidad, en concordancia con la Ley N.° 29733 de Protección de Datos Personales. El Excel origen y los scripts SQL contienen registros de estudiantes; revisa este punto antes de cambiar la visibilidad del repositorio.
+Los datos personales se trataron con criterios de minimización y confidencialidad, en concordancia con la Ley N.° 29733 de Protección de Datos Personales. El Excel origen, los scripts SQL y el archivo .pbix contienen registros de estudiantes.
